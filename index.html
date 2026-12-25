@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071522" />
+  <meta name="description" content="Thiệp Giáng Sinh 3D lung linh – gửi lời chúc Noel ấm áp." />
+  <title>Winter Wishes ✦ Merry Christmas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <canvas id="scene" aria-label="Khung cảnh Giáng Sinh 3D"></canvas>
+
+  <main class="experience">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Winter Wishes">
+        <span class="brand-mark">✦</span>
+        <span>WINTER <b>WISHES</b></span>
+      </a>
+      <div class="topbar-right">
+        <span class="live-dot"></span>
+        <span>CHRISTMAS EDITION</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span></span> A LITTLE MAGIC FOR YOU <span></span></div>
+      <div class="title-wrap">
+        <p class="small-title">May your days be merry & bright</p>
+        <h1>Merry <em>Christmas</em></h1>
+        <div class="title-sparkle sparkle-a">✧</div>
+        <div class="title-sparkle sparkle-b">✦</div>
+      </div>
+      <p class="intro">Một mùa đông dịu dàng, một chút phép màu<br class="desktop-only"> và thật nhiều điều ấm áp dành cho bạn.</p>
+
+      <article class="wish-card" id="wishCard">
+        <div class="card-glow"></div>
+        <div class="card-border"></div>
+        <div class="card-content">
+          <div class="card-topline"><span>✧</span> SEASON'S GREETINGS <span>✧</span></div>
+          <div class="mini-tree">✦</div>
+          <h2>Gửi bạn,</h2>
+          <p class="wish-message" id="wishMessage">
+            Chúc bạn một mùa Giáng Sinh an lành, vui vẻ và ngập tràn tiếng cười.
+            Mong những điều tốt đẹp sẽ nhẹ nhàng ghé đến, những ước mơ nhỏ
+            dần thành hiện thực và trái tim luôn được sưởi ấm bởi yêu thương.
+          </p>
+          <div class="signature-line"></div>
+          <p class="signature">With warmest wishes <span>♡</span></p>
+          <div class="card-bottom">DECEMBER <b>25</b> · 2026</div>
+        </div>
+        <span class="corner corner-tl"></span><span class="corner corner-tr"></span>
+        <span class="corner corner-bl"></span><span class="corner corner-br"></span>
+      </article>
+
+      <div class="actions">
+        <button class="primary-btn" id="openBtn"><span>✧</span> Mở lời chúc <span class="arrow">↗</span></button>
+        <button class="round-btn" id="soundBtn" aria-label="Bật hoặc tắt âm thanh" title="Âm thanh"><span id="soundIcon">♫</span></button>
+        <button class="round-btn" id="snowBtn" aria-label="Tăng tuyết" title="Tuyết rơi"><span>❄</span></button>
+      </div>
+      <p class="hint" id="hint">DI CHUỘT ĐỂ KHÁM PHÁ PHÉP MÀU · CHẠM ĐỂ TƯƠNG TÁC</p>
+    </section>
+
+    <footer class="footer">
+      <span>MADE WITH <b>♡</b> & A LITTLE CHRISTMAS MAGIC</span>
+      <span class="footer-stars">✦ &nbsp; ✧ &nbsp; ✦</span>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status">Chúc bạn một mùa Noel thật ấm áp! ✨</div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
